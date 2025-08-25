@@ -1,0 +1,130 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #585858;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+#welcomeForm, #chatroom {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 90%;
+    max-width: 400px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    background-color: #ffffff;
+}
+
+#welcomeForm {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#welcomeForm h2, #chatroom h2 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+#welcomeForm input[type="text"], #messageInput {
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+#welcomeForm button, #chatroom button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#chatroom button i {
+    margin-right: 8px;
+}
+
+#chatroom .leave-button {
+    background-color: #dc3545;
+    color: #fff;
+}
+
+#chatroom .leave-button:hover {
+    background-color: #c82333;
+}
+
+
+#welcomeForm button:hover, #chatroom button:hover {
+    background-color: #00b345;
+}
+
+#messages {
+    border: 1px solid #ddd;
+    padding: 10px;
+    height: 300px;
+    width: 100%;
+    overflow-y: scroll;
+    background-color: #f8f9fa;
+    border-radius: 5px;
+    box-sizing: border-box;
+    margin-bottom: 10px;
+}
+
+#messages div {
+    padding: 8px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    background-color: #e2e6ea;
+}
+
+#messages div.join {
+    background-color: #d4edda;
+}
+
+#messages div.leave {
+    background-color: #f8d7da;
+}
+
+#inputArea {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+#buttons {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+
+#buttons button:last-child {
+    background-color: #007bff;
+    color: #fff;
+    width: 48%;
+}
+
+#buttons button:first-child {
+    background-color: #dc3545;
+    color: #fff;
+    width: 48%;
+}
+#logo {
+    width: 200px; 
+    height: auto;
+    margin-bottom: 20px;
+}

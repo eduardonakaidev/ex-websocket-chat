@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat Unipar</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <div id="welcomeForm">
+        <h2>Seja bem-vindo ao chat!</h2>
+        <input type="text" id="username" placeholder="Escolha seu nick"/>
+        <button onclick="enterChatRoom()">Acessar sala de bate-papo</button>
+    </div>
+    <div id="chatroom">
+        <img src="logo-unipar.png" alt="Logo Unipar" id="logo">
+        <h2>Sala de bate-papo Unipar 6º período ADS</h2>
+        <div id="messages"></div>
+        <div id="inputArea">
+            <input type="text" id="messageInput" placeholder="Digite sua mensagem...">
+            <div id="buttons">
+                <button class="leave-button" onclick="leaveChat()">
+                    <i class="fas fa-sign-out-alt"></i> Sair da sala
+                </button>
+                <button onclick="sendMessage()">
+                    <i class="fas fa-paper-plane"></i> Enviar
+                </button>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/sockjs-client/dist/sockjs.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/stompjs/lib/stomp.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
